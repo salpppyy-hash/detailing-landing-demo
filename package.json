@@ -1,0 +1,14 @@
+{
+  "name": "detailing-landing",
+  "version": "1.0.0",
+  "description": "Премиальный лендинг для студии детейлинга автомобилей с калькулятором стоимости, SQLite (sql.js) и уведомлениями в Telegram",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "sql.js": "^1.12.0"
+  }
+}
